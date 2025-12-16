@@ -1,0 +1,426 @@
+{
+  "fruit": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "colour": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 2,
+      "name": "Banana",
+      "colour": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": 3,
+      "name": "Orange",
+      "colour": "Orange",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 4,
+      "name": "Grapes",
+      "colour": "Purple",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": 5,
+      "name": "Kiwi",
+      "colour": "Green",
+      "vitamin": "Vitamin E"
+    },
+    {
+      "id": 6,
+      "name": "Mango",
+      "colour": "Yellow",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 7,
+      "name": "Pineapple",
+      "colour": "Brown",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 8,
+      "name": "Watermelon",
+      "colour": "Green",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 9,
+      "name": "Papaya",
+      "colour": "Orange",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 10,
+      "name": "Strawberry",
+      "colour": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 11,
+      "name": "Blueberry",
+      "colour": "Blue",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": 12,
+      "name": "Peach",
+      "colour": "Pink",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 13,
+      "name": "Pear",
+      "colour": "Green",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 14,
+      "name": "Pomegranate",
+      "colour": "Red",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": 15,
+      "name": "Cherry",
+      "colour": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 16,
+      "name": "Guava",
+      "colour": "Light Green",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 17,
+      "name": "Dragon Fruit",
+      "colour": "Pink",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 18,
+      "name": "Blackberry",
+      "colour": "Black",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": 19,
+      "name": "Lemon",
+      "colour": "Yellow",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 20,
+      "name": "Avocado",
+      "colour": "Green",
+      "vitamin": "Vitamin E"
+    },
+    {
+      "id": 21,
+      "name": "Fig",
+      "colour": "Purple",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": 22,
+      "name": "Plum",
+      "colour": "Purple",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 23,
+      "name": "Apricot",
+      "colour": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 24,
+      "name": "Lychee",
+      "colour": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 25,
+      "name": "Raspberry",
+      "colour": "Red",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": 26,
+      "name": "Mulberry",
+      "colour": "Black",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 27,
+      "name": "Cantaloupe",
+      "colour": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 28,
+      "name": "Cranberry",
+      "colour": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 29,
+      "name": "Starfruit",
+      "colour": "Yellow",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 30,
+      "name": "Persimmon",
+      "colour": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 31,
+      "name": "Custard Apple",
+      "colour": "Green",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 32,
+      "name": "Sapota",
+      "colour": "Brown",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 33,
+      "name": "Passion Fruit",
+      "colour": "Purple",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 34,
+      "name": "Jackfruit",
+      "colour": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": 35,
+      "name": "Durian",
+      "colour": "Green",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 36,
+      "name": "Tamarind",
+      "colour": "Brown",
+      "vitamin": "Vitamin B1"
+    },
+    {
+      "id": 37,
+      "name": "Gooseberry",
+      "colour": "Green",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 38,
+      "name": "Olive",
+      "colour": "Green",
+      "vitamin": "Vitamin E"
+    },
+    {
+      "id": 39,
+      "name": "Nectarine",
+      "colour": "Red",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 40,
+      "name": "Kumquat",
+      "colour": "Orange",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 41,
+      "name": "Tangerine",
+      "colour": "Orange",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 42,
+      "name": "Coconut",
+      "colour": "Brown",
+      "vitamin": "Vitamin E"
+    },
+    {
+      "id": 43,
+      "name": "Date",
+      "colour": "Brown",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": 44,
+      "name": "Elderberry",
+      "colour": "Purple",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 45,
+      "name": "Goji Berry",
+      "colour": "Red",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": 46,
+      "name": "Longan",
+      "colour": "Brown",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 47,
+      "name": "Mangosteen",
+      "colour": "Purple",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 48,
+      "name": "Quince",
+      "colour": "Yellow",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 49,
+      "name": "Pomelo",
+      "colour": "Green",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": 50,
+      "name": "Soursop",
+      "colour": "Green",
+      "vitamin": "Vitamin B1"
+    }
+  ],
+  "user": [
+    {
+      "id": 501,
+      "name": "JohnDoe",
+      "phone": "+1-555-123-4567"
+    },
+    {
+      "id": 502,
+      "name": "JaneSmith",
+      "phone": "+1-555-987-6543"
+    },
+    {
+      "id": 503,
+      "name": "MikeRoss",
+      "phone": "+1-555-222-7890"
+    },
+    {
+      "id": 504,
+      "name": "RachelGreen",
+      "phone": "+1-555-333-1212"
+    },
+    {
+      "id": 505,
+      "name": "ChandlerBing",
+      "phone": "+1-555-444-5656"
+    },
+    {
+      "id": 506,
+      "name": "MonicaGeller",
+      "phone": "+1-555-111-2323"
+    },
+    {
+      "id": 507,
+      "name": "RossGeller",
+      "phone": "+1-555-999-3434"
+    },
+    {
+      "id": 508,
+      "name": "PhoebeBuffay",
+      "phone": "+1-555-777-4545"
+    },
+    {
+      "id": 509,
+      "name": "JoeyTribbiani",
+      "phone": "+1-555-666-8989"
+    },
+    {
+      "id": 510,
+      "name": "HarveySpecter",
+      "phone": "+1-555-121-6767"
+    },
+    {
+      "id": 511,
+      "name": "DonnaPaulsen",
+      "phone": "+1-555-545-7878"
+    },
+    {
+      "id": 512,
+      "name": "LouisLitt",
+      "phone": "+1-555-343-9999"
+    },
+    {
+      "id": 513,
+      "name": "JessicaPearson",
+      "phone": "+1-555-898-0000"
+    },
+    {
+      "id": 514,
+      "name": "HaroldGunderson",
+      "phone": "+1-555-434-2323"
+    },
+    {
+      "id": 515,
+      "name": "SheldonCooper",
+      "phone": "+1-555-777-1111"
+    },
+    {
+      "id": 516,
+      "name": "LeonardHofstadter",
+      "phone": "+1-555-222-2222"
+    },
+    {
+      "id": 517,
+      "name": "PennyHofstadter",
+      "phone": "+1-555-333-3333"
+    },
+    {
+      "id": 518,
+      "name": "AmyFowler",
+      "phone": "+1-555-444-4444"
+    },
+    {
+      "id": 519,
+      "name": "BernadetteRostenkowski",
+      "phone": "+1-555-555-5555"
+    },
+    {
+      "id": 520,
+      "name": "HowardWolowitz",
+      "phone": "+1-555-666-6666"
+    }
+  ],
+  "post": [
+    {
+      "id": 101,
+      "title": "Healthy ",
+      "bio": "Boost is your immunity with fruits rich in Vitamin C.",
+      "userId": 501
+    },
+    {
+      "id": 102,
+      "title": "Tropical Delights",
+      "bio": "Explore tropical fruits packed with nutrients.",
+      "userId": 502
+    },
+    {
+      "id": 103,
+      "title": "Citrus Power",
+      "bio": "Why citrus fruits are essential for daily vitamin intake.",
+      "userId": 503
+    }
+  ]
+}
